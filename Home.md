@@ -6,14 +6,14 @@ This Wiki is written for FERMO version 0.8.5. We are trying to keep the wiki upd
 
 The pages in this Wiki are separated into three parts, which are listed below. Clicking on any of the items leads to the respective page.
 
-- User-guides
+- User-Guides
     - [Input data formats overview](https://github.com/mmzdouc/FERMO/wiki/Input-data-formats)
     - [Peak table generation tutorial](https://github.com/mmzdouc/FERMO/wiki/Peaktable-generation-tutorial)
     - [Group metadata file preparation tutorial](https://github.com/mmzdouc/FERMO/wiki/Metadata-file-preparation-tutorial)
     - [Quantitative biological data file preparation tutorial](https://github.com/mmzdouc/FERMO/wiki/Bioactivity-data-file-preparation-tutorial)
     - [Spectral library preparation tutorial](https://github.com/mmzdouc/FERMO/wiki/Spectral-library-preparation-tutorial)
     - [Data interpretation](https://github.com/mmzdouc/FERMO/wiki/Data-interpretation)
-- Pages
+- FERMO Pages
     - [Landing page](https://github.com/mmzdouc/FERMO/wiki/Pages-Landing-page)
     - [Processing page](https://github.com/mmzdouc/FERMO/wiki/Pages-Processing-page)
     - [Loading page](https://github.com/mmzdouc/FERMO/wiki/Pages-Loading-page)
