@@ -18,11 +18,11 @@ It is possible that two features show correlating *m/z* ratios by chance only, a
 #### List of adducts
 
 A_mz denotes peak A and is considered the \[M+H]<sup>+</sup>. Masses are defined as: 
-Na = 21.981942 (proton already subtracted), H = 1.007276 (mass of proton), C13_12 = 1.0033548 (mass difference between 13C and 12C isotopes), <sup>56</sup>Fe = 55.934940.
+Na = 22.989218 (proton already subtracted), H = 1.007276 (mass of proton), C13_12 = 1.0033548 (mass difference between 13C and 12C isotopes), <sup>56</sup>Fe = 55.934940.
 
-- **\[M+Na\]<sup>+</sup>:** `(A_mz + Na)`
+- **\[M+Na\]<sup>+</sup>:** `(A_mz - H + Na)`
     
-- **\[2M+Na\]<sup>+</sup>:** `((2 * (A_mz - H)) + Na + H)`
+- **\[2M+Na\]<sup>+</sup>:** `((2 * (A_mz - H)) + Na)`
 
 - **\[M+2H\]<sup>2+</sup>, \[2M+H\]<sup>+</sup>**: `((A_mz + H)/2)` **\[1\]**
 
