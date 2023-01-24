@@ -18,7 +18,7 @@ It is possible that two features show correlating *m/z* ratios by chance only, a
 #### List of adducts
 
 A_mz denotes peak A and is considered the \[M+H]<sup>+</sup>. Masses are defined as: 
-Na = 22.989218 (proton already subtracted), H = 1.007276 (mass of proton), C13_12 = 1.0033548 (mass difference between 13C and 12C isotopes), <sup>56</sup>Fe = 55.934940.
+Na = 22.989218, H = 1.007276 (mass of proton), C13_12 = 1.0033548 (mass difference between 13C and 12C isotopes), <sup>56</sup>Fe = 55.934940, NH4 = 18.033823, K = 38.963158, H2O = 18.011114.
 
 - **\[M+Na\]<sup>+</sup>:** `(A_mz - H + Na)`
     
@@ -51,6 +51,14 @@ Na = 22.989218 (proton already subtracted), H = 1.007276 (mass of proton), C13_1
 - **+1 isotopic peak of \[M+2H\]<sup>2+</sup>**: `(A_mz + (C13_12/2))` **\[2\]**
 
 - **\[M+<sup>56</sup>Fe-2H\]<sup>+</sup>**: `(A_mz - (3 * H) + <sup>56</sup>Fe)`
+
+- **\[M+NH<sub>4</sub>\]<sup>+</sup>**: `(A_mz - H + NH4)`
+
+- **\[M+K\]<sup>+</sup>:** `(A_mz - H + K)`
+
+- **\[M+H<sub>2</sub>O+H\]<sup>+</sup>:** `(A_mz + H2O)`
+
+- **\[M-H<sub>2</sub>O+H\]<sup>+</sup>:** `(A_mz - H2O)`
 
 **\[1\]**: Here, one of the ions is the \[2M+H\]<sup>+</sup> ion, the other one is the \[M+2H\]<sup>2+</sup> ion. Lack of isotopic pattern makes it not possible to say which is which, so both are annotated. Consider two overlapping peaks A and B: peak A with *m/z* 1648.47; peak B with *m/z* 824.74. If A is assumed \[M+H\]<sup>+</sup>, B would be \[M+2H\]<sup>2+</sup>. If B is assumed \[M+H\]<sup>+</sup>, A would be \[2M+H\]<sup>+</sup>. Thus, assignment is performed for \[M+2H\]<sup>2+</sup> and \[2M+H\]<sup>+</sup> in parallel.
 
