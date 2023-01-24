@@ -2,7 +2,7 @@ Hello and welcome to the FERMO Dashboard Wiki pages.
 
 FERMO is a dashboard app for the processing and visualization of LC-MS/MS data, and its pairing to quantitative biological data and group metadata. It is aimed toward the exploration and prioritization of compounds and/or samples for consecutive investigation, isolation and elucidation. 
 
-This Wiki is written for FERMO version 0.8.7. We are trying to keep the wiki updated with future changes.
+This Wiki is written for FERMO version 0.8.8. We are trying to keep the wiki updated with future changes.
 
 The pages in this Wiki are separated into three parts, which are listed below. Clicking on any of the items leads to the respective page.
 
