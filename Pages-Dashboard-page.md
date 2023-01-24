@@ -34,7 +34,7 @@ In the sample table, each row represents one sample, with information on:
 - the Diversity Score
 - the the Spec(ificity) Score 
 - the Mean Novelty Score
-- the total number of moleculat features
+- the total number of molecular features
 - the number of non-blank molecular features
 - the number of blank-associated and/or molecular features without MS/MS information
 
@@ -120,8 +120,6 @@ Molecular features can be filtered for several aspects. All filters can be combi
     - 83 (select the molecular feature with the ID number 83)
 - **Spectral network ID search**: Integer search: allows to search for a specific spectral network ID. All molecular features associated with this network will be selected. Example:
     - 0 (select all molecular features in the spectral network with number 0)
-- **Fold-changes filter**: Integer search: allows to search for molecular features that show a specific fold change between groups. Fold-changes are calculated by pairwise comparison of mean intensity of a molecular feature between groups (provided that group metadata was provided). The fields accepts a single integer digit. Features with associated fold changes equal to or higher than the chosen filter will be selected. This allows to identify features that show a high difference in intensity between two groups (e.g. healthy versus diseased). Example:
-    - 4 (select all molecular feature showing a fold change of 4 or higher between groups)
 - **Group filter (features)**: Text search: allows to filter for molecular features that are associated to a specific group. This field enables to use regular expressions. Examples:
     - '^group_1$' (select molecular features only found in group_1)
     - 'group_1|group_2' (select all molecular features either in group_1 or in group_2)
@@ -134,6 +132,9 @@ Molecular features can be filtered for several aspects. All filters can be combi
     - '2' (only select molecular features that are detected in at least 2 samples)
 - **Precursor m/z search**: range: allows to search for a range of precursor *m/z* values. Examples:
     - '400' - '800' (only selects molecular features with precursor *m/z* values between 400 and 800)
+- **Fold-changes filter**: Combined integer and regular expression search: allows to search for molecular features that show a specific fold change between groups. Fold-changes are calculated by pairwise comparison of mean intensity of a molecular feature between groups (provided that group metadata was provided). The left field accepts a single integer digit, and the right field accepts a regular expression denoting a specific group. The right field is optional and can be omitted. Features with associated fold changes equal to or higher than the integer will be selected. If a regular expression was included, the feature must be over the specified fold change in the specified group This allows to identify features that show a high difference in intensity between two groups (e.g. healthy versus diseased). Furthermore, certain fold-changes and groups can also be excluded from selection Examples:
+    - 4; (select all molecular feature showing a fold change of 4 or higher between groups)
+    - 4; "group_1/group_2" (select all molecular feature showing a fold change of 4 or higher when comparing the average intensity of the feature across group_1 and group_2)
 
 Furthermore, buttons are provided that allow to save the FERMO session file or to export molecular feature tables/peak tables:
 - **Save FERMO session file (JSON)**: Allows to save the current FERMO session for later use, or to share it with collaborators.
