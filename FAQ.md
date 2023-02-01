@@ -38,6 +38,11 @@ The easiest way to fix this problem is to open the startup script in a text edit
 
 For the installation of FERMO, several dependencies need to be downloaded via the program `pip`. This process is automatized and usually works well. Under certain circumstances, errors can appear during installation, leading to `ModuleNotFoundError` errors. Sometimes, these errors arise due to package incompatibilities between existing and new packages, and have been mostly observed for the `Anaconda` packaging system. These errors are difficult to track down and reproduce. Usually, the only solution is to re-install Anaconda and/or update it to the newest version and try again with the installation. See also *"Installation: problems with automatic startup script"* here in the FAQs.
 
+#### Installation: startup-script cannot find conda installation on WINDOWS
+
+- "I have Miniconda3/Anaconda3 installed on my WINDOWS computer, but the startup script cannot find it. What can I do?"
+
+We recommend installing Miniconda/Anaconda with default settings. If settings were changed and Miniconda3/Anaconda3 was installed on another drive, the pre-defined paths in the `FERMO_START_WINDOWS.bat` script do not work anymore. The script checks for a conda installation in `C:\Users\your_username\miniconda3\` or `C:\Users\your_username\anaconda3\`. It is possible to  edit the `FERMO_START_WINDOWS.bat` file and adapt the path variables to your system setup ( `MINICONDAPATH` and `MINIENVPATH` for Miniconda3 or `ANACONDAPATH` and `ANAENVPATH` for Anaconda3). Alternatively, re-install Miniconda3/Anaconda3 and keep default installation settings.
 
 
 #### Missing functionality
