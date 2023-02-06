@@ -31,12 +31,17 @@ What happens is that the startup script finds a conda environment called `FERMO`
 
 The easiest way to fix this problem is to open the startup script in a text editor (e.g. WordPad) and change the name of the environment from `FERMO` to something like `FERMO_vx.y.z` (where x.y.z is the version currently used). For `FERMO_START_WINDOWS.bat`, this would mean changing `FERMO_VER=FERMO` to `FERMO_VER=FERMO_vx.y.z`. For `FERMO_START_LINUX.sh`, this would mean changing `FERMO_VER="FERMO"` to `FERMO_VER="FERMO_vx.y.z"`. Executing the startup script will create a new environment and re-install the dependencies, fixing the error.  
 
-
 #### Installation: package download/installation errors with pip
 
 - "During installation of FERMO, I receive errors and the program does not start. How can I fix this?"
 
 For the installation of FERMO, several dependencies need to be downloaded via the program `pip`. This process is automatized and usually works well. Under certain circumstances, errors can appear during installation, leading to `ModuleNotFoundError` errors. Sometimes, these errors arise due to package incompatibilities between existing and new packages, and have been mostly observed for the `Anaconda` packaging system. These errors are difficult to track down and reproduce. Usually, the only solution is to re-install Anaconda and/or update it to the newest version and try again with the installation. See also *"Installation: problems with automatic startup script"* here in the FAQs.
+
+#### Installation: timeout errors with pip
+
+- "During installation of FERMO, I get a `socket.timeout` error. What does that mean and how can I fix this?"
+
+A `socket.timeout` error suggests an unstable internet connection during installation. To fix this problem and install the missing dependencies, simply execute `pip --timeout=100 install .` in the FERMO directory. This will attempt to reinstall FERMO with more flexible timeout settings, accommodating unstable connections.
 
 #### Installation: startup-script cannot find conda installation on WINDOWS
 
