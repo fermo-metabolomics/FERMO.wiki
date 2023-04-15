@@ -11,7 +11,7 @@ The example data can be found in the **'example_data'** folder on the [*FERMO Gi
 - **Molecular feature**: an LC-MS extracted ion chromatogram (EIC) peak with specific attributes (e.g. mass-to-charge-ratio *m/z*, retention time *RT*, ...). 
 - **Peak table**: a table summarizing detected molecular features across samples.
 
-#### Step-by-Step Guide
+### Step-by-Step Guide
 
 1. Start FERMO, following the instructions in the installation guide in the FERMO Wiki.
 
