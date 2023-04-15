@@ -4,6 +4,10 @@ This page describes the step-by-step installation of FERMO on macOS.
 
 **Note: to update FERMO, simply download and install the newest version.**
 
+***
+**ATTENTION: on machines with the M1 chip, FERMO has problems with running the `ms2query` annotation module. In command line mode, `ms2query` runs well even on machines with the M1. Therefore, this seems to be an issue with the `dash` framework FERMO uses. We hope to fix this issue in future releases of FERMO.**
+***
+
 ### Step-by-step installation
 
 1. Download FERMO to an easily accessible location with write permissions, such as the Downloads folder or the Desktop. This can be done by simply downloading the repository as ZIP-compressed folder from the GitHub page (via the green "Code" button on the top right side of this page -> "Download ZIP"). Unpack the package. Alternatively, clone this repository.
