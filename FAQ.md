@@ -2,6 +2,8 @@
 
 This section serves as reference for frequently asked questions. The questions cover common installation problems, but also questions regarding interactions with the dashboard interface. If your question is not addressed here, please feel free to open a [new Issue on the GitHub page](https://github.com/mmzdouc/FERMO/issues). 
 
+***
+
 #### Dashboard: cytoscape plugin not working
 
 - "In the dashboard view, the spectral similarity/molecular network is not shown when I click on a molecular feature. Why?"
@@ -11,6 +13,8 @@ There are two reasons why a click on a molecular feature does not trigger the sp
 First, the molecular feature might not have any associated MS² spectrum, either because there was none attributed during pre-processing, or because the MS² spectrum was filtered due to poor quality. By default, a MS² spectrum must have a minimum of 8 fragments to be considered appropriate. If you want to keep low-quality MS² spectra, set the **'Minimal required number of fragments per MS² spectrum'** filter on the [Processing page](https://github.com/mmzdouc/FERMO/wiki/Pages-Processing-page) to a lower value (e.g. 0).
 
 Second, the molecular feature might be part of a very large spectral similarity/molecular network (>250 nodes). Due to performance limitations of the cytoscape.js plugin, rendering of such large networks is disabled in FERMO. In any way, such networks are not very informative and can be better perceived by looking at the chromatogram view, which is always enabled.
+
+***
 
 #### Installation: problems with automatic startup script
 
@@ -31,11 +35,15 @@ What happens is that the startup script finds a conda environment called `FERMO`
 
 The easiest way to fix this problem is to open the startup script in a text editor (e.g. WordPad) and change the name of the environment from `FERMO` to something like `FERMO_vx.y.z` (where x.y.z is the version currently used). For `FERMO_START_WINDOWS.bat`, this would mean changing `FERMO_VER=FERMO` to `FERMO_VER=FERMO_vx.y.z`. For `FERMO_START_LINUX.sh`, this would mean changing `FERMO_VER="FERMO"` to `FERMO_VER="FERMO_vx.y.z"`. Executing the startup script will create a new environment and re-install the dependencies, fixing the error.  
 
+***
+
 #### Installation: package download/installation errors with pip
 
 - "During installation of FERMO, I receive errors and the program does not start. How can I fix this?"
 
 For the installation of FERMO, several dependencies need to be downloaded via the program `pip`. This process is automatized and usually works well. Under certain circumstances, errors can appear during installation, leading to `ModuleNotFoundError` errors. Sometimes, these errors arise due to package incompatibilities between existing and new packages, and have been mostly observed for the `Anaconda` packaging system. These errors are difficult to track down and reproduce. Usually, the only solution is to re-install Anaconda and/or update it to the newest version and try again with the installation. See also *"Installation: problems with automatic startup script"* here in the FAQs.
+
+***
 
 #### Installation: timeout errors with pip
 
@@ -45,16 +53,21 @@ A `socket.timeout` error suggests an unstable internet connection during install
 
 #### Installation: startup-script cannot find conda installation on WINDOWS
 
+***
+
 - "I have Miniconda3/Anaconda3 installed on my WINDOWS computer, but the startup script cannot find it. What can I do?"
 
 We recommend installing Miniconda/Anaconda with default settings. If settings were changed and Miniconda3/Anaconda3 was installed on another drive, the pre-defined paths in the `FERMO_START_WINDOWS.bat` script do not work anymore. The script checks for a conda installation in `C:\Users\your_username\miniconda3\` or `C:\Users\your_username\anaconda3\`. It is possible to  edit the `FERMO_START_WINDOWS.bat` file and adapt the path variables to your system setup ( `MINICONDAPATH` and `MINIENVPATH` for Miniconda3 or `ANACONDAPATH` and `ANAENVPATH` for Anaconda3). Alternatively, re-install Miniconda3/Anaconda3 and keep default installation settings.
 
+***
 
 #### Missing functionality
 
 - "I would like to have a certain functionality which is missing in FERMO. What should I do?"
 
 FERMO is still under active development. If you are missing a particular functionality, please feel free to open an [Issue on the GitHub page](https://github.com/mmzdouc/FERMO/issues), make a pull request, or contact the developers. We are happy to receive feedback.
+
+***
 
 #### Processing time
 
