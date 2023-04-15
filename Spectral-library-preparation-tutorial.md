@@ -9,11 +9,11 @@ Annotation of molecular features is an essential part in LC-MS/MS data processin
 
 FERMO accepts a user-provided library in the .mgf-format. Further formats may be added in future releases.
 
-A minimum spectral library entry must:
-- Start with `BEGIN IONS`
-- Have a `PEPMASS` entry denoting the precursor ion *m/z* (which must not be `0.0` or `1.0`)
-- Have a number of fragment - intensity pairs (e.g. `172.073334	80.0`)
-- End with `END IONS`
+A **minimal** spectral library entry **must**:
+- Start with `BEGIN IONS`;
+- Have a `PEPMASS` entry denoting the precursor ion *m/z* (which must not be `0.0` or `1.0`);
+- Have a number of fragment - intensity pairs (e.g. `172.073334	80.0`);
+- End with `END IONS`;
 
 #### Example spectral library entry
 
