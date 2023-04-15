@@ -5,7 +5,7 @@ Metadata is an essential part of LC-MS/MS data. It provides (biological) context
 
 ### Metadata file preparation instructions
 
-FERMO accepts and quantitative biological data (from here: quant_data for short) in form of a .csv (comma-separated values)-file, which can be prepared using a spreadsheet program (e.g. Microsoft Excel, OpenOffice Calc). It requires the following format :
+FERMO accepts quantitative biological data (e.g. bioactivity data; from now on: quant_data for short) in form of a .csv (comma-separated values)-file, which can be prepared using a spreadsheet program (e.g. Microsoft Excel, OpenOffice Calc). It requires the following format :
 
 - A column with the title `sample_name` and the full names of the samples (including their endings).
 - A column with the title `quant_data`, containing the quantitative measure of the sample (in numeric form).
@@ -29,6 +29,6 @@ Further, some conditions must be met:
 - Each sample must have a single measurement associated to it (no duplicate entries in column `sample_name`).
 - The bioactivity values must be positive numeric values. Rows with a quant_data value of 0 are ignored.
 
-Common mistakes during bioactivity file preparation are:
+#### Common mistakes:
 
-- Instead of a comma `,`, some other delimiter (e.g. `tab`, `;`, `|`) was used in the .csv-file (can be checked by opening the file in a text editor (e.g. Notepad).
+- Instead of a comma `,`, some other delimiter (e.g. `tab`, `;`, `|`) was used in the .csv-file (can be checked by opening the file in a text editor (e.g. Notepad)).
