@@ -10,7 +10,7 @@ This page describes the step-by-step installation of FERMO on Windows.
 
 2. Download the latest Miniconda3 version from the [Conda website](https://docs.conda.io/en/latest/miniconda.html) and install it with default settings. Details on the installation procedure can be found in [this Guide.](https://docs.conda.io/projects/conda/en/latest/user-guide/install/windows.html) Anaconda can also be used, but its installation requires substantially more disk space. If Miniconda or Anaconda were already installed before, please **update** to the latest version, to prevent errors during the installation. Of note, other package managers may be used, but have not been tested.
 
-3. Once Miniconda3/Anaconda3 was installed/updated, there are two options to run FERMO. The easiest option is by double-clicking the startup script `FERMO_START_WINDOWS.bat` in the FERMO directory. This script will start FERMO, create a package management environment, download and install all dependencies, and open a browser window where FERMO will already be running. 
+3. Once Miniconda3/Anaconda3 is installed/updated, there are two options to run FERMO. The easiest way is to double-click the startup script `FERMO_START_WINDOWS.bat` in the FERMO directory. This script will start FERMO, create a package management environment, download and install all dependencies, and open a browser window where FERMO will already be running. 
 
 4. After use, close the command line window in which FERMO runs, or terminate execution of the program by hitting `ctrl+c`.
 
@@ -18,7 +18,7 @@ This page describes the step-by-step installation of FERMO on Windows.
 
 ### Installation failed: manual installation and start
 
-If the script was not able to install and/or start FERMO, it might be because Miniconda3/Anaconda3 was installed on another drive than `C:`. Other commonly observed errors and their solutions are described in the [FAQs.](https://github.com/mmzdouc/FERMO/wiki/FAQ). Perform the following steps to install and start FERMO manually (underthe assumption that Conda was installed successfully):
+If the script was not able to install and/or start FERMO, it might be because Miniconda3/Anaconda3 was installed on another drive than `C:`. Other commonly observed errors and their solutions are described in the [FAQs.](https://github.com/mmzdouc/FERMO/wiki/FAQ). Perform the following steps to install and start FERMO manually (under the assumption that Conda was installed successfully):
 
 1. Open the **Anaconda Prompt** from the Windows Start menu. Perform the following steps in the Anaconda prompt command line window.
 
