@@ -2,6 +2,8 @@
 
 This Wiki article describes the **Loading mode** of LC-MS/MS data processing dashboard FERMO.
 
+<img src='https://user-images.githubusercontent.com/95709447/232227653-73b2092f-f023-4a4b-8da6-8ebfa257d06e.png' alt="peaktable_export" width='1000'>
+
 ## Loading mode
 
 The **Loading mode** allows to load a previously generated **FERMO session file**.
