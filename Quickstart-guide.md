@@ -1,6 +1,6 @@
 ### Overview
 
-This guide describes the essential steps to process and analyze data with FERMO. The data used in this guide was described in the article [**Mitja M. Zdouc et al. FERMO: a Dashboard for Streamlined Rationalized Prioritization of Molecular Features from Mass Spectrometry Data. bioRxiv (2022)**](https://doi.org/10.1101/2022.12.21.521422) and can be found in the **'example_data'** folder on the [*FERMO GitHub page*](https://github.com/mmzdouc/FERMO).
+This guide describes the essential steps to process and analyze data with FERMO. The data used in this guide was described in the article [**Mitja M. Zdouc et al. FERMO: a Dashboard for Streamlined Rationalized Prioritization of Molecular Features from Mass Spectrometry Data. bioRxiv (2022)**](https://doi.org/10.1101/2022.12.21.521422) and can be found in the **'example_data'** folder on the [**FERMO GitHub page**](https://github.com/mmzdouc/FERMO).
 
 
 #### Terminology
