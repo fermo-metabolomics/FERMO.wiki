@@ -6,7 +6,7 @@ This Wiki was last updated for FERMO version 0.8.11.
 
 - Download and Installation
     - [Windows](https://github.com/mmzdouc/FERMO/wiki/Installation-Windows)
-    - [MacOS]()
+    - [macOS](https://github.com/mmzdouc/FERMO/wiki/Installation-macOS)
     - [Linux](https://github.com/mmzdouc/FERMO/wiki/Installation-Linux)
 
 - User-Guides
