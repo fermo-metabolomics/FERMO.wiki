@@ -12,7 +12,8 @@ The dashboard is organized into six fields:
 - **Cytoscape view - spectral similarity networking (5)**
 - **filter and export panel (6)**
 
-[[https://github.com/mmzdouc/FERMO/blob/main/wiki_assets/dashboard-overview.png|alt=dashboard-overview.png]]
+<img src='https://user-images.githubusercontent.com/95709447/232227843-9b44fc2e-b2ee-4bb3-8b0f-3079bba6ef1d.png' alt="dashboard_overview" width='600'>
+
 
 #### Sample Information Tables
 
@@ -39,8 +40,8 @@ In the sample table, each row represents one sample, with information on:
 - the number of blank-associated and/or molecular features without MS/MS information
 
 For more information on the custom scores (Diversity, Specificity, and Mean Novelty), see the ['Scores' page](https://github.com/mmzdouc/FERMO/wiki/Scores-page).
- 
-[[https://github.com/mmzdouc/FERMO/blob/main/wiki_assets/dashboard_sample_table.png|alt=dashboard_sample_table.png]]
+
+<img src='https://user-images.githubusercontent.com/95709447/232227857-fbf3659a-5898-4463-a515-e6a36ee6cbff.png' alt="dashboard_sample_table" width='600'>
 
 #### Sample Chromatogram Overview
 
@@ -60,7 +61,7 @@ The lower chromatogram shows spectral similarity between molecular features:
 
 All molecular features have a tooltip that appears upon cursor-hovering and gives information key attributes such as *m/z*, *RT*, and annotation. To get more information, molecular features can be clicked, which triggers various elements in the dashboard, such as the **molecular feature information table (3)**, the **sample chromatograms (4)** and the **Cytoscape view - spectral similarity networking (5)**.
 
-[[https://github.com/mmzdouc/FERMO/blob/main/wiki_assets/dashboard_sample_chrom_view.png|alt=dashboard_sample_chrom_view.png]]
+<img src='https://user-images.githubusercontent.com/95709447/232227850-a64b7704-5703-47f3-80c6-20a31e68d0ea.png' alt="dashboard_sample_chrom_view" width='600'>
 
 #### Molecular Feature Information Table
 
@@ -71,13 +72,13 @@ The **molecular feature information table (3)** summarizes all available informa
 - information about grouping, intensities across samples, and annotations on co-eluting ion adducts
 - information about the associated spectral similarity network
 
-[[https://github.com/mmzdouc/FERMO/blob/main/wiki_assets/dashboard-feature_information_table.png|alt=dashboard-feature_information_table.png]]
+<img src='https://user-images.githubusercontent.com/95709447/232227834-bfb140dd-f42b-48a1-98dd-65a10c8acb0a.png' alt="dashboard_feature_information_table" width='600'>
 
 #### Sample Chromatograms
 
 The **sample chromatograms (4)** shows the focused molecular feature highlighted across all samples in which it was detected, sorted for highest to lowest intensity. This view can give an overview of the neighborhood of the molecular feature in the chromatograms, and to select the best sample for isolation. The view is restricted to +- 10% of the retention time of the sample, centered on the molecular feature under investigation. 
 
-[[https://github.com/mmzdouc/FERMO/blob/main/wiki_assets/dashboard_chrom_overview.png|alt=dashboard_chrom_overview.png]]
+<img src='https://user-images.githubusercontent.com/95709447/232227830-0a6bd0c1-db31-4d9a-b360-0b1e253d9f46.png' alt="dashboard_chrom_overview" width='600'>
 
 #### Cytoscape View - Spectral Similarity Networking
 
@@ -94,7 +95,7 @@ In the spectral similarity view, nodes are color-coded after their attribute:
 
 Nodes and edges can be clicked to get more information on them, without having to change the overall view. This triggers the tables below the network view: the left table shows general information about the clicked node, while the right shows information about the clicked edge.
 
-[[https://github.com/mmzdouc/FERMO/blob/main/wiki_assets/dashboard_networking_view.png|alt=dashboard_networking_view.png]]
+<img src='https://user-images.githubusercontent.com/95709447/232227836-88c5eb4a-1ae7-4ff1-aac8-7106f5b4bb41.png' alt="dashboard_networking_view" width='600'>
 
 #### Filter and download panel
 
@@ -147,4 +148,4 @@ Furthermore, buttons are provided that allow to save the FERMO session file or t
 
 Peak table and feature table exports will automatically provide the processing log (as JSON formatted file, containing the used processing parameters) with every download.
 
-[[https://github.com/mmzdouc/FERMO/blob/main/wiki_assets/dashboard_filters_export.png|alt=dashboard_filters_export.png]]
+<img src='https://user-images.githubusercontent.com/95709447/232227834-bfb140dd-f42b-48a1-98dd-65a10c8acb0a.png' alt="dashboard_filters_export" width='600'>
