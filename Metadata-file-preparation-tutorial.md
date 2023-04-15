@@ -31,7 +31,7 @@ Additionally, the following conditions must be met:
 - There must be only two columns, with the titles `sample_name` and `attribute`
 - Each sample must be associated to a single group
 
-#### suggestions:
+#### Suggestions:
 
 -We advise the following naming convention for group names: **single words** made up by lowercase letters (a-z) and digits (0-9), **without any whitespace**, punctuation, or special characters (except for the underscore symbol '_'). Good group names would be for example `group_1`, `group_2`, or `marine`, `terrestrial`, or `treatment`, `control`.
 - Group names are case-sensitive, meaning that `group1`, `Group1` and `GROUP1` would be interpreted as **three** different groups by the program. 
