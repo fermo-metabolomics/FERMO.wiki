@@ -13,7 +13,7 @@ The example data can be found in the **'example_data'** folder on the [*FERMO Gi
 
 ### Step-by-Step Guide
 
-1. Start FERMO, following the instructions in the installation guide in the FERMO Wiki.
+1. Start FERMO, following the instructions in the installation guide in the [FERMO Wiki](https://github.com/mmzdouc/FERMO/wiki/Home/).
 
 2. On the landing page, select the **Processing mode**.
 
