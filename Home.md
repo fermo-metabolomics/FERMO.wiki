@@ -10,7 +10,7 @@ The pages in this Wiki are separated into three parts, which are listed below. C
     - [Input data formats overview](https://github.com/mmzdouc/FERMO/wiki/Input-data-formats)
     - [Peak table generation tutorial](https://github.com/mmzdouc/FERMO/wiki/Peaktable-generation-tutorial)
     - [Group metadata file preparation tutorial](https://github.com/mmzdouc/FERMO/wiki/Metadata-file-preparation-tutorial)
-    - [Quantitative biological data file preparation tutorial](https://github.com/mmzdouc/FERMO/wiki/Bioactivity-data-file-preparation-tutorial)
+    - [Quantitative biological data/bioactivity file preparation tutorial](https://github.com/mmzdouc/FERMO/wiki/Bioactivity-data-file-preparation-tutorial)
     - [Spectral library preparation tutorial](https://github.com/mmzdouc/FERMO/wiki/Spectral-library-preparation-tutorial)
     - [Data interpretation](https://github.com/mmzdouc/FERMO/wiki/Data-interpretation)
 - FERMO Pages
