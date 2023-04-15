@@ -3,13 +3,13 @@
 This Wiki page gives an overview of the different scores that are calculated and used in FERMO to support molecular feature inspection and prioritization. 
 
 Scores utilized in the **sample information tables**:
-    - Diversity score 
-    - Specificity score 
-    - Mean Novelty score 
+- Diversity score 
+- Specificity score 
+- Mean Novelty score 
 
 Scores utilized in the **sample chromatogram overview**:
-    - Novelty score
-    - QuantData score
+- Novelty score
+- QuantData score
 
 ### Sample Information Tables Scores
 
