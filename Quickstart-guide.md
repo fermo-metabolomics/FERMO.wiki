@@ -46,7 +46,7 @@ The example data can be found in the **'example_data'** folder on the [*FERMO Gi
 7. To display a specific sample, click on one of the rows in the **Sample Information Tables (A)**. This triggers the update of the **Sample Chromatogram Overview (B)**, which displays the molecular features detected in the sample. Hovering over a molecular feature presents general information. A click on a molecular feature focuses it, which triggers an update of the **Molecular Feature Information Table (C)**, the **Cytoscape Spectral Similarity Networking (D)**, and the **Sample Chromatograms (E)**.
 
 <img src='https://user-images.githubusercontent.com/95709447/232227857-fbf3659a-5898-4463-a515-e6a36ee6cbff.png' alt="overview_table" width='450'>
-<hr>
+<br/>
 <img src='https://user-images.githubusercontent.com/95709447/232227850-a64b7704-5703-47f3-80c6-20a31e68d0ea.png' alt="main_chromatogram" width='800'>
 
 
