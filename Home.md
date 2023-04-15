@@ -2,11 +2,15 @@ Hello and welcome to the FERMO Dashboard Wiki pages.
 
 FERMO is a dashboard app for the processing and visualization of LC-MS/MS data, and its pairing to quantitative biological data and group metadata. It is aimed toward the exploration and prioritization of compounds and/or samples for consecutive investigation, isolation and elucidation. 
 
-This Wiki is written for FERMO version 0.8.9. We are trying to keep the wiki updated with future changes.
+This Wiki was last updated for FERMO version 0.8.11.
 
-The pages in this Wiki are separated into three parts, which are listed below. Clicking on any of the items leads to the respective page.
+- Download and Installation
+    - [Windows](https://github.com/mmzdouc/FERMO/wiki/Installation-Windows)
+    - [MacOS]()
+    - [Linux](https://github.com/mmzdouc/FERMO/wiki/Installation-Linux)
 
 - User-Guides
+    - [Quickstart guide](https://github.com/mmzdouc/FERMO/wiki/Quickstart-guide)
     - [Input data formats overview](https://github.com/mmzdouc/FERMO/wiki/Input-data-formats)
     - [Peak table generation tutorial](https://github.com/mmzdouc/FERMO/wiki/Peaktable-generation-tutorial)
     - [Group metadata file preparation tutorial](https://github.com/mmzdouc/FERMO/wiki/Metadata-file-preparation-tutorial)
