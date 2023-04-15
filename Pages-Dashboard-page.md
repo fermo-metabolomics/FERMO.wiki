@@ -72,13 +72,13 @@ The **molecular feature information table (3)** summarizes all available informa
 - information about grouping, intensities across samples, and annotations on co-eluting ion adducts
 - information about the associated spectral similarity network
 
-<img src='https://user-images.githubusercontent.com/95709447/232227834-bfb140dd-f42b-48a1-98dd-65a10c8acb0a.png' alt="dashboard_feature_information_table" width='600'>
+<img src='https://user-images.githubusercontent.com/95709447/232227834-bfb140dd-f42b-48a1-98dd-65a10c8acb0a.png' alt="dashboard_feature_information_table" width='300'>
 
 #### Sample Chromatograms
 
 The **sample chromatograms (4)** shows the focused molecular feature highlighted across all samples in which it was detected, sorted for highest to lowest intensity. This view can give an overview of the neighborhood of the molecular feature in the chromatograms, and to select the best sample for isolation. The view is restricted to +- 10% of the retention time of the sample, centered on the molecular feature under investigation. 
 
-<img src='https://user-images.githubusercontent.com/95709447/232227830-0a6bd0c1-db31-4d9a-b360-0b1e253d9f46.png' alt="dashboard_chrom_overview" width='600'>
+<img src='https://user-images.githubusercontent.com/95709447/232227830-0a6bd0c1-db31-4d9a-b360-0b1e253d9f46.png' alt="dashboard_chrom_overview" width='300'>
 
 #### Cytoscape View - Spectral Similarity Networking
 
@@ -148,4 +148,4 @@ Furthermore, buttons are provided that allow to save the FERMO session file or t
 
 Peak table and feature table exports will automatically provide the processing log (as JSON formatted file, containing the used processing parameters) with every download.
 
-<img src='https://user-images.githubusercontent.com/95709447/232227834-bfb140dd-f42b-48a1-98dd-65a10c8acb0a.png' alt="dashboard_filters_export" width='600'>
+<img src='https://user-images.githubusercontent.com/95709447/232227834-bfb140dd-f42b-48a1-98dd-65a10c8acb0a.png' alt="dashboard_filters_export" width='300'>
