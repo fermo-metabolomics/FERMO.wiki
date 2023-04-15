@@ -31,13 +31,13 @@ Additionally, the following conditions must be met:
 - There must be only two columns, with the titles `sample_name` and `attribute`
 - Each sample must be associated to a single group
 
-Furthermore, there are some suggestions:
+#### suggestions:
 
 -We advise the following naming convention for group names: **single words** made up by lowercase letters (a-z) and digits (0-9), **without any whitespace**, punctuation, or special characters (except for the underscore symbol '_'). Good group names would be for example `group_1`, `group_2`, or `marine`, `terrestrial`, or `treatment`, `control`.
 - Group names are case-sensitive, meaning that `group1`, `Group1` and `GROUP1` would be interpreted as **three** different groups by the program. 
 - While there is no limit on the number of different groups used, it is suggested to keep this number low, to make it easier to detect differences between groups. 
 
-Common mistakes during metadata file preparation are:
+#### Common mistakes:
 
-- The metadata file format was mistaken with the one used in GNPS molecular networking, which has a different format
+- The metadata file format was mistaken with the one used in GNPS molecular networking, which has a **different format**
 - Instead of a comma `,`, some other delimiter (e.g. `tab`, `;`, `|`) was used in the .csv-file (can be checked by opening the file in a text editor (e.g. Notepad)
