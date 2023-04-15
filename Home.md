@@ -10,6 +10,7 @@ This Wiki was last updated for FERMO version 0.8.11.
     - [Linux](https://github.com/mmzdouc/FERMO/wiki/Installation-Linux)
 
 - User-Guides
+    - [Prerequisites](https://github.com/mmzdouc/FERMO/wiki/Prerequisites)
     - [Quickstart guide](https://github.com/mmzdouc/FERMO/wiki/Quickstart-guide)
     - [Input data formats overview](https://github.com/mmzdouc/FERMO/wiki/Input-data-formats)
     - [Peak table generation tutorial](https://github.com/mmzdouc/FERMO/wiki/Peaktable-generation-tutorial)
