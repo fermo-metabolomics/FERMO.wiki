@@ -1,10 +1,8 @@
-### Overview
-
-This page describes the step-by-step installation of FERMO on Windows.
+<br>
 
 **Note: to update FERMO, simply download and install the newest version.**
 
-### Step-by-step installation
+### Automated installation
 
 1. Download FERMO to an easily accessible location with write permissions, such as the Downloads folder or the Desktop. This can be done by simply downloading the repository as ZIP-compressed folder from the GitHub page (via the green "Code" button on the top right side of this page -> "Download ZIP"). Unpack the package, for example by using [7-Zip ](https://www.7-zip.org/). Alternatively, clone this repository.
 
@@ -16,7 +14,7 @@ This page describes the step-by-step installation of FERMO on Windows.
 
 5. To start FERMO the next time, simply double-click the startup script `FERMO_START_WINDOWS.bat` again.
 
-### Installation failed: manual installation and start
+### Automated installation failed: step-by-step manual installation and start
 
 If the script was not able to install and/or start FERMO, it might be because Miniconda3/Anaconda3 was installed on another drive than `C:`. Other commonly observed errors and their solutions are described in the [FAQs.](https://github.com/mmzdouc/FERMO/wiki/FAQ). Perform the following steps to install and start FERMO manually (under the assumption that Conda was installed successfully):
 
