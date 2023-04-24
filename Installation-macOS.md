@@ -1,6 +1,4 @@
-### Overview
-
-This page describes the step-by-step installation of FERMO on macOS.
+<br>
 
 **Note: to update FERMO, simply download and install the newest version.**
 
@@ -8,7 +6,7 @@ This page describes the step-by-step installation of FERMO on macOS.
 **ATTENTION: on machines with the M1 chip, FERMO has problems with running the `ms2query` annotation module. In command line mode, `ms2query` runs well even on machines with the M1. Therefore, this seems to be an issue with the `dash` framework FERMO uses. We hope to fix this issue in future releases of FERMO.**
 ***
 
-### Step-by-step installation
+### Automated installation
 
 1. Download FERMO to an easily accessible location with write permissions, such as the Downloads folder or the Desktop. This can be done by simply downloading the repository as ZIP-compressed folder from the GitHub page (via the green "Code" button on the top right side of this page -> "Download ZIP"). Unpack the package. Alternatively, clone this repository.
 
@@ -22,7 +20,7 @@ This page describes the step-by-step installation of FERMO on macOS.
 
 5. To start FERMO the next time, simply run the startup script `./FERMO_START_LINUX.sh` again. FERMO should then open in a few seconds.
 
-### Installation failed: manual installation and start
+### Automated installation failed: step-by-step manual installation and start
 
 Under certain circumstances, the startup script `./FERMO_START_macOS.sh` may not work as intended. Commonly observed errors and their solutions are described in the [FAQs](https://github.com/mmzdouc/FERMO/wiki/FAQ). Perform the following steps to install and start FERMO manually (under the assumption that Conda was installed successfully):
 
