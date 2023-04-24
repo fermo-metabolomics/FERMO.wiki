@@ -4,7 +4,7 @@ This page describes the step-by-step installation of FERMO on Linux.
 
 **Note: to update FERMO, simply download and install the newest version.**
 
-### Step-by-step installation
+### Automated installation
 
 1. Download FERMO to an easily accessible location with write permissions, such as the Downloads folder or the Desktop. This can be done by simply downloading the repository as ZIP-compressed folder from the GitHub page (via the green "Code" button on the top right side of this page -> "Download ZIP"). Unpack the package. Alternatively, clone this repository.
 
@@ -18,7 +18,7 @@ This page describes the step-by-step installation of FERMO on Linux.
 
 5. To start FERMO the next time, simply run the startup script `./FERMO_START_LINUX.sh` again. FERMO should then open in a few seconds.
 
-### Installation failed: manual installation and start
+### Automated installation failed: step-by-step manual installation and start
 
 Under certain circumstances, the startup script `./FERMO_START_LINUX.sh` may not work as intended. Commonly observed errors and their solutions are described in the [FAQs.](https://github.com/mmzdouc/FERMO/wiki/FAQ). Perform the following steps to install and start FERMO manually (under the assumption that Conda was installed successfully):
 
