@@ -1,6 +1,4 @@
-### Overview
-
-This page describes the step-by-step installation of FERMO on Linux.
+<br>
 
 **Note: to update FERMO, simply download and install the newest version.**
 
