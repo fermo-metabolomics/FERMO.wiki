@@ -18,7 +18,7 @@
 
 ### Automated installation failed: step-by-step manual installation and start
 
-Under certain circumstances, the startup script `./FERMO_START_LINUX.sh` may not work as intended. Commonly observed errors and their solutions are described in the [FAQs.](https://github.com/mmzdouc/FERMO/wiki/FAQ). Perform the following steps to install and start FERMO manually (under the assumption that Conda was installed successfully):
+Under certain circumstances, the startup script `./FERMO_START_LINUX.sh` may not work as intended. Commonly observed errors and their solutions are described in the [FAQs](https://github.com/mmzdouc/FERMO/wiki/FAQ). Perform the following steps to install and start FERMO manually (under the assumption that Conda was installed successfully):
 
 1. Open a new terminal window. Navigate to the previously downloaded and unpacked FERMO directory, using the `cd` ("change directory") and `ls` ("list directory") commands. This must be done every time FERMO is started.
 
